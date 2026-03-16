@@ -1,0 +1,219 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+text-decoration:none;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00ffcc;
+}
+
+nav a{
+margin-left:30px;
+color:white;
+font-size:18px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00ffcc;
+}
+
+.home{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:60px;
+height:100vh;
+padding:0 10%;
+}
+
+.home-img img{
+width:300px;
+border-radius:50%;
+box-shadow:0 0 40px #00ffcc;
+}
+
+.home-content h1{
+font-size:50px;
+}
+
+.home-content span{
+color:#00ffcc;
+}
+
+.home-content h3{
+font-size:30px;
+margin:10px 0;
+}
+
+.home-content p{
+max-width:400px;
+margin-bottom:20px;
+}
+
+.social-icons a{
+display:inline-flex;
+width:40px;
+height:40px;
+border:2px solid #00ffcc;
+border-radius:50%;
+align-items:center;
+justify-content:center;
+margin-right:10px;
+color:#00ffcc;
+font-size:20px;
+transition:0.3s;
+}
+
+.social-icons a:hover{
+background:#00ffcc;
+color:black;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 25px;
+border:2px solid #00ffcc;
+border-radius:30px;
+color:#00ffcc;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#00ffcc;
+color:black;
+}
+
+.games{
+padding:80px 10%;
+text-align:center;
+}
+
+.heading{
+font-size:40px;
+margin-bottom:40px;
+color:#00ffcc;
+}
+
+.game-container{
+display:flex;
+justify-content:center;
+}
+
+.game-box{
+background:#111;
+padding:20px;
+border-radius:10px;
+width:300px;
+box-shadow:0 0 20px #00ffcc;
+}
+
+.game-box img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top: 80px;
+}
+
+#about{
+background:#111;
+}
+
+#about h2{
+font-size:4rem;
+margin-bottom:2rem;
+color:#b74b4b;
+}
+
+#about p{
+font-size:1.6rem;
+max-width:700px;
+}
+
+#games h2{
+font-size:4rem;
+margin-bottom:2rem;
+color:#b74b4b;
+}
+
+.game-box{
+background:#161616;
+padding:2rem;
+border-radius:1rem;
+width:300px;
+}
+
+.game-box img{
+width:100%;
+border-radius:1rem;
+margin-bottom:1rem;
+}
+
+.game-box h3{
+font-size:2rem;
+}
+
+.game-box p{
+font-size:1.4rem;
+}
+
+#achievements{
+background:#111;
+}
+
+#achievements h2{
+font-size:4rem;
+margin-bottom:6rem;
+color:#b74b4b;
+}
+
+#achievements ul{
+font-size:1.6rem;
+margin-left:2rem;
+}
+
+#contact h2{
+font-size:4rem;
+margin-bottom:2rem;
+color:#b74b4b;
+}
+
+#contact ul{
+font-size:1.6rem;
+margin-left:2rem;
+}
+
+section{
+min-height: 100vh;
+padding: 8 rem 9% 5rem;    
+}
+
+h2{
+margin-bottom: 3rem;    
+}
